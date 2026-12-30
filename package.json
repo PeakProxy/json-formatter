@@ -1,0 +1,11 @@
+{
+  "name": "@peakproxy/json-formatter",
+  "version": "1.0.0",
+  "description": "Validate, indent or minify JSON without rounding numbers or changing key order.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.16" },
+  "exports": "./json-format.mjs",
+  "scripts": { "start": "node cli.mjs", "test": "node --test" }
+}
